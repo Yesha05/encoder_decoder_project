@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Encoder-Decoder Demo</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1>Encoder-Decoder NLP Demo</h1>
+    <p class="subtitle">Machine Translation (DE → EN) &amp; Text Summarization</p>
+
+    <div class="tabs">
+      <button class="tab active" onclick="switchTab('translate')">Translate</button>
+      <button class="tab" onclick="switchTab('summarize')">Summarize</button>
+    </div>
+
+    <!-- Translation panel -->
+    <div id="translate-panel" class="panel">
+      <label>German input</label>
+      <textarea id="src-text" rows="4" placeholder="Ein kleines Mädchen sitzt auf einer Schaukel..."></textarea>
+      <button onclick="doTranslate()">Translate → English</button>
+      <div class="output" id="trans-output"></div>
+    </div>
+
+    <!-- Summarization panel -->
+    <div id="summarize-panel" class="panel hidden">
+      <label>English text to summarize</label>
+      <textarea id="sum-text" rows="6" placeholder="Paste a long article or paragraph..."></textarea>
+      <button onclick="doSummarize()">Summarize</button>
+      <div class="output" id="sum-output"></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

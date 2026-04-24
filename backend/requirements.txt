@@ -1,0 +1,7 @@
+flask
+flask-cors
+torch
+torchtext
+numpy
+sacrebleu
+spacy
